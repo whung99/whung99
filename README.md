@@ -33,14 +33,14 @@
 | Project | Description | Stack |
 |---|---|---|
 | 📚&nbsp;[**EssAI**](https://github.com/whung99/EssAI) | Multi-agent academic research assistant: agents search arXiv and Semantic Scholar, then plan, write, critique and cite a sourced answer | Python, LangGraph, LangChain, ChromaDB, Chainlit |
-| 🎟️&nbsp;[**Stamp Larry**](https://github.com/whung99/app-letudiant) | Mobile-first PWA for the Salon de l'Étudiant: NFC/QR stand scanning, digital passport, real-time lead-scoring dashboard | Next.js, TypeScript, Tailwind, shadcn/ui |
+| 🎟️&nbsp;[**Stamp Larry**](https://github.com/whung99/app-letudiant) | L'Étudiant fair app: mobile-first PWA with NFC/QR stand scanning, a digital passport and a real-time lead-scoring dashboard for organisers | Next.js, TypeScript, Tailwind, shadcn/ui |
 | 🕹️&nbsp;[**Portfolio**](https://github.com/whung99/whung99.github.io) | Pixel-art arcade portfolio, accessibility-checked (WCAG AA contrast, reduced motion) — [whung99.github.io](https://whung99.github.io) | React, SCSS, GitHub Actions |
 
 ### 🏆 Hackathons
 
 | Project | Result | What I did |
 |---|---|---|
-| 🧩&nbsp;**Supplier data AI platform** | **1st place**, Albert School × LVMH Hackathon (Jan 2026) | Data modelling and user stories for a platform that aggregates scattered supplier data with analytics and RAG-based natural-language queries; pitched to LVMH decision-makers |
+| 🧩&nbsp;[**Supplier IQ**](https://github.com/echen28/lvmh_hackathon) | **1st place**, Albert School × LVMH Hackathon (Jan 2026) | AI supplier-risk platform: real-time news analysis with Llama 3, a resilience score (rule of law, certifications, near-shoring) and certificate anomaly checks. My part: data modelling and user stories; pitched to LVMH decision-makers |
 | 👵&nbsp;[**Elderly**](https://elderly.cc/) | **1st place**, {Tech: Europe} Paris AI Hackathon (Feb 2026) | AI phone companion for seniors, built as a team in 48 hours: I worked on needs analysis and user stories through to the working voice-agent prototype |
 
 ---
