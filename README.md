@@ -41,7 +41,7 @@
 | Project | Result | What I did |
 |---|---|---|
 | 🧩&nbsp;**Supplier data AI platform** | **1st place**, Albert School × LVMH Hackathon (Jan 2026) | Data modelling and user stories for a platform that aggregates scattered supplier data with analytics and RAG-based natural-language queries; pitched to LVMH decision-makers |
-| 🎙️&nbsp;**AI voice agent** | **1st place**, Paris AI Hackathon (Feb 2026) | From needs analysis and user stories to a working voice agent prototype in 48 hours |
+| 👵&nbsp;[**Elderly**](https://elderly.cc/) | **1st place**, {Tech: Europe} Paris AI Hackathon (Feb 2026) | AI phone companion for seniors, built as a team in 48 hours: I worked on needs analysis and user stories through to the working voice-agent prototype |
 
 ---
 
